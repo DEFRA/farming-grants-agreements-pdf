@@ -193,6 +193,10 @@ Instructions for setting up SonarCloud can be found in [sonar-project.properties
 | :------------- | :---------- |
 | `GET: /health` | Health      |
 
+## Contributing
+
+Before opening a PR, read [CONTRIBUTING.md](CONTRIBUTING.md) for the sensitive-data review checklist, reviewer guidance, and safe use of AI assistants.
+
 ## Licence
 
 THIS INFORMATION IS LICENSED UNDER THE CONDITIONS OF THE OPEN GOVERNMENT LICENCE found at:
