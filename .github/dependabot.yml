@@ -57,7 +57,7 @@ updates:
       - dependency-name: 'eslint-*'
       - dependency-name: 'eslint'
       - dependency-name: "@types/node"
-        versions: [">=25"] # Use Node LTS
+        versions: [">=27"] # Use Node LTS
 
     # Schedule run every Monday, local time
     schedule:
@@ -81,7 +81,7 @@ updates:
 
     ignore:
       - dependency-name: "node"
-        versions: [">=25"] # Use Node LTS
+        versions: [">=27"] # Use Node LTS
       - dependency-name: "mongo"
         versions: [">=7.1"] # CDP uses MongoDB 7.0
 
@@ -101,7 +101,7 @@ updates:
 
     ignore:
       - dependency-name: "node"
-        versions: [">=25"] # Use Node LTS
+        versions: [">=27"] # Use Node LTS
       - dependency-name: "mongo"
         versions: [">=7.1"] # CDP uses MongoDB 7.0
 
