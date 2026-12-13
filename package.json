@@ -8,7 +8,7 @@
     "#~/*": "./src/*"
   },
   "engines": {
-    "node": ">=24.11.0"
+    "node": ">=26"
   },
   "scripts": {
     "dev": "NODE_ENV=development npm run server:watch",
